@@ -1,0 +1,34 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Large data/artifacts (uncomment if you do NOT want to track them)
+# *.npy
+# *.pkl
+# train_vibration.npy
+# test_vibration.npy
+# features_*.pkl
+# train_spec.npy
+# test_spec.npy
+# train_order.npy
+# test_order.npy
+# train_envorder.npy
+# test_envorder.npy
+# oof_*.npy
+# pairoof_*.npy
+# test_probs*.npy
