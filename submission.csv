@@ -45,7 +45,7 @@ FX8499321,healthy
 FX6418569,misalignment
 FX8431060,bearing_fault
 FX5222603,imbalance
-FX2924857,looseness
+FX2924857,healthy
 FX4626255,bearing_fault
 FX1723415,misalignment
 FX8388894,healthy
@@ -191,7 +191,7 @@ FX6613810,healthy
 FX9828284,bearing_fault
 FX9294457,misalignment
 FX3538908,misalignment
-FX7568875,looseness
+FX7568875,healthy
 FX0635532,misalignment
 FX3314037,healthy
 FX8529484,imbalance
@@ -316,7 +316,7 @@ FX5071789,healthy
 FX3986971,imbalance
 FX8305631,looseness
 FX5301270,healthy
-FX9187099,healthy
+FX9187099,imbalance
 FX1288689,bearing_fault
 FX1865330,healthy
 FX3727985,healthy
@@ -419,7 +419,7 @@ FX3115792,bearing_fault
 FX2874746,misalignment
 FX7281032,healthy
 FX6997631,looseness
-FX0142072,healthy
+FX0142072,imbalance
 FX0739983,looseness
 FX7015348,bearing_fault
 FX7991136,looseness
@@ -443,7 +443,7 @@ FX0643772,imbalance
 FX5207010,looseness
 FX2507285,misalignment
 FX7362733,misalignment
-FX2522030,healthy
+FX2522030,imbalance
 FX0803871,misalignment
 FX3398563,looseness
 FX1364192,looseness
@@ -531,7 +531,7 @@ FX7607906,looseness
 FX4986475,imbalance
 FX2255022,healthy
 FX4245100,healthy
-FX2619971,imbalance
+FX2619971,healthy
 FX6173124,imbalance
 FX6708249,healthy
 FX7438930,misalignment
@@ -640,20 +640,20 @@ FX7953038,misalignment
 FX0739896,healthy
 FX1813471,looseness
 FX6744238,misalignment
-FX0267884,imbalance
+FX0267884,healthy
 FX7967015,imbalance
 FX0058086,looseness
 FX2980932,looseness
 FX9593843,bearing_fault
 FX6834053,misalignment
 FX0504972,imbalance
-FX9474580,imbalance
+FX9474580,healthy
 FX4895921,healthy
 FX5411249,healthy
 FX4949483,looseness
 FX3783694,imbalance
 FX3171960,looseness
-FX0662348,healthy
+FX0662348,imbalance
 FX6892063,imbalance
 FX0947246,imbalance
 FX7764024,looseness
@@ -715,7 +715,7 @@ FX8187692,imbalance
 FX0498383,misalignment
 FX1308275,imbalance
 FX6544617,healthy
-FX0664071,imbalance
+FX0664071,healthy
 FX3267705,misalignment
 FX0990442,imbalance
 FX7744589,imbalance
@@ -789,7 +789,7 @@ FX6575949,looseness
 FX8855456,misalignment
 FX2399486,bearing_fault
 FX7497290,bearing_fault
-FX9186917,healthy
+FX9186917,bearing_fault
 FX2209501,healthy
 FX2386254,misalignment
 FX9662210,healthy
@@ -949,7 +949,7 @@ FX5637709,healthy
 FX9063777,healthy
 FX9844657,misalignment
 FX5742758,healthy
-FX8775499,looseness
+FX8775499,healthy
 FX6127530,healthy
 FX0546999,misalignment
 FX1116606,looseness
@@ -1010,7 +1010,7 @@ FX9801482,misalignment
 FX8278005,imbalance
 FX7435646,imbalance
 FX8067723,bearing_fault
-FX0129415,misalignment
+FX0129415,healthy
 FX3691022,healthy
 FX8807489,bearing_fault
 FX6376366,bearing_fault
@@ -1250,7 +1250,7 @@ FX5805582,misalignment
 FX1107713,healthy
 FX7888824,imbalance
 FX1006826,misalignment
-FX7050753,imbalance
+FX7050753,healthy
 FX0512958,healthy
 FX4409569,healthy
 FX6616499,imbalance
@@ -1447,7 +1447,7 @@ FX9423858,bearing_fault
 FX7411240,imbalance
 FX5053407,healthy
 FX6885618,misalignment
-FX4460861,imbalance
+FX4460861,healthy
 FX7421933,misalignment
 FX2365666,imbalance
 FX6459643,healthy
@@ -1595,7 +1595,7 @@ FX2783629,bearing_fault
 FX5628175,healthy
 FX6569895,looseness
 FX2965551,healthy
-FX3243044,misalignment
+FX3243044,healthy
 FX5074491,imbalance
 FX6068392,healthy
 FX9904418,misalignment
@@ -1834,7 +1834,7 @@ FX3144341,looseness
 FX6323052,bearing_fault
 FX0182873,misalignment
 FX2690348,bearing_fault
-FX6831797,imbalance
+FX6831797,healthy
 FX1750059,looseness
 FX4856215,bearing_fault
 FX7034173,imbalance
@@ -2107,7 +2107,7 @@ FX0083786,misalignment
 FX3191199,looseness
 FX1647724,healthy
 FX9156507,bearing_fault
-FX6917398,misalignment
+FX6917398,healthy
 FX2324965,bearing_fault
 FX8704442,misalignment
 FX3338824,looseness
@@ -2326,7 +2326,7 @@ FX7542375,looseness
 FX2346546,misalignment
 FX0414399,looseness
 FX7025365,looseness
-FX6203124,misalignment
+FX6203124,healthy
 FX7136403,imbalance
 FX5401879,healthy
 FX6845263,healthy
@@ -2345,7 +2345,7 @@ FX3400627,imbalance
 FX0021601,imbalance
 FX5814831,misalignment
 FX9946407,misalignment
-FX9713211,misalignment
+FX9713211,healthy
 FX7480115,healthy
 FX6805305,healthy
 FX7919745,healthy
@@ -2794,7 +2794,7 @@ FX7337672,imbalance
 FX2928903,healthy
 FX5303971,healthy
 FX0619240,looseness
-FX9255335,imbalance
+FX9255335,healthy
 FX9778631,misalignment
 FX8680266,misalignment
 FX9322607,misalignment
@@ -2848,7 +2848,7 @@ FX1018236,healthy
 FX0512670,healthy
 FX0797326,looseness
 FX2563748,imbalance
-FX0941808,imbalance
+FX0941808,healthy
 FX8661465,imbalance
 FX0722216,healthy
 FX0522525,healthy
@@ -3097,7 +3097,7 @@ FX8422213,misalignment
 FX4828315,bearing_fault
 FX7931960,imbalance
 FX9958591,healthy
-FX9565939,imbalance
+FX9565939,healthy
 FX6552166,imbalance
 FX6085172,misalignment
 FX9671439,looseness
@@ -3110,7 +3110,7 @@ FX2710348,bearing_fault
 FX1912538,bearing_fault
 FX5739653,bearing_fault
 FX7209378,misalignment
-FX5620938,bearing_fault
+FX5620938,healthy
 FX4824280,misalignment
 FX2892830,healthy
 FX7476911,misalignment
@@ -3118,7 +3118,7 @@ FX4738876,bearing_fault
 FX4193986,imbalance
 FX8807779,healthy
 FX0422705,healthy
-FX8997039,imbalance
+FX8997039,healthy
 FX2531166,misalignment
 FX7011660,bearing_fault
 FX2567367,misalignment
@@ -3127,7 +3127,7 @@ FX8233022,misalignment
 FX6433839,bearing_fault
 FX2246008,misalignment
 FX6961553,misalignment
-FX0566265,imbalance
+FX0566265,healthy
 FX4270416,bearing_fault
 FX7692126,imbalance
 FX9149200,looseness
@@ -3157,7 +3157,7 @@ FX5165298,imbalance
 FX1259858,healthy
 FX5454240,imbalance
 FX1887586,looseness
-FX8365504,misalignment
+FX8365504,healthy
 FX4626118,bearing_fault
 FX4245127,healthy
 FX2286910,looseness
@@ -3360,7 +3360,7 @@ FX9560152,imbalance
 FX6714545,misalignment
 FX0189745,healthy
 FX1468147,healthy
-FX4425807,misalignment
+FX4425807,healthy
 FX5771909,healthy
 FX8838768,healthy
 FX0223051,imbalance
@@ -3380,7 +3380,7 @@ FX3516476,imbalance
 FX1531683,bearing_fault
 FX2376451,imbalance
 FX7260470,healthy
-FX0334144,imbalance
+FX0334144,healthy
 FX2732801,healthy
 FX9771451,healthy
 FX6851041,misalignment
@@ -3433,7 +3433,7 @@ FX3270308,imbalance
 FX7662677,healthy
 FX3929355,bearing_fault
 FX5243808,healthy
-FX8022696,healthy
+FX8022696,misalignment
 FX4452621,imbalance
 FX2770200,imbalance
 FX3249395,imbalance
@@ -3564,7 +3564,7 @@ FX4739543,imbalance
 FX0364299,bearing_fault
 FX3781080,healthy
 FX0350870,imbalance
-FX3628489,healthy
+FX3628489,misalignment
 FX4105923,looseness
 FX7876565,bearing_fault
 FX6713763,healthy
@@ -3807,7 +3807,7 @@ FX0335544,imbalance
 FX0756724,healthy
 FX7135788,bearing_fault
 FX6100865,bearing_fault
-FX9185233,looseness
+FX9185233,healthy
 FX6179383,looseness
 FX8470315,imbalance
 FX9010557,imbalance
@@ -3882,7 +3882,7 @@ FX3531053,misalignment
 FX6946894,misalignment
 FX6078266,healthy
 FX4785191,imbalance
-FX7825826,misalignment
+FX7825826,healthy
 FX3635566,looseness
 FX8007839,healthy
 FX1074940,misalignment
@@ -3926,11 +3926,11 @@ FX7071043,misalignment
 FX0603017,healthy
 FX2496937,misalignment
 FX9704525,healthy
-FX7641662,looseness
+FX7641662,healthy
 FX2487939,misalignment
 FX7908242,bearing_fault
 FX0748686,healthy
-FX6178492,imbalance
+FX6178492,healthy
 FX2562061,looseness
 FX4344159,healthy
 FX5911500,healthy
@@ -4229,7 +4229,7 @@ FX0516377,healthy
 FX8984752,misalignment
 FX8377693,imbalance
 FX7809615,bearing_fault
-FX3710463,imbalance
+FX3710463,healthy
 FX3419015,bearing_fault
 FX8687392,looseness
 FX1142411,misalignment
@@ -4315,7 +4315,7 @@ FX9621556,looseness
 FX1869982,imbalance
 FX3491646,looseness
 FX9763423,healthy
-FX7207492,imbalance
+FX7207492,healthy
 FX4157866,healthy
 FX8152783,healthy
 FX0747285,imbalance
@@ -4386,7 +4386,7 @@ FX2346816,misalignment
 FX6384975,misalignment
 FX9246564,bearing_fault
 FX8912788,bearing_fault
-FX4123728,misalignment
+FX4123728,healthy
 FX2787860,healthy
 FX7817437,healthy
 FX8412473,imbalance
@@ -4420,7 +4420,7 @@ FX0352483,healthy
 FX0064438,healthy
 FX1890290,misalignment
 FX8603104,misalignment
-FX0649058,looseness
+FX0649058,healthy
 FX7061545,looseness
 FX4717042,misalignment
 FX2846086,imbalance
@@ -4433,7 +4433,7 @@ FX6969580,imbalance
 FX3710812,imbalance
 FX9527974,imbalance
 FX6277464,imbalance
-FX3819740,healthy
+FX3819740,misalignment
 FX0849326,imbalance
 FX4757128,bearing_fault
 FX8340979,healthy
@@ -4569,7 +4569,7 @@ FX2392859,bearing_fault
 FX1880340,healthy
 FX5014874,healthy
 FX2054489,healthy
-FX9478911,healthy
+FX9478911,imbalance
 FX1399423,looseness
 FX4297183,bearing_fault
 FX9102359,misalignment
@@ -4690,7 +4690,7 @@ FX2838520,looseness
 FX3781995,misalignment
 FX8955789,healthy
 FX5599313,bearing_fault
-FX2466875,misalignment
+FX2466875,healthy
 FX3860808,bearing_fault
 FX2645484,imbalance
 FX9249098,healthy
@@ -4744,7 +4744,7 @@ FX0124491,healthy
 FX9010511,imbalance
 FX5686252,misalignment
 FX4202815,looseness
-FX3853340,healthy
+FX3853340,imbalance
 FX4054075,misalignment
 FX1104280,imbalance
 FX9487167,bearing_fault
@@ -4876,7 +4876,7 @@ FX1662571,healthy
 FX5271828,imbalance
 FX5299212,looseness
 FX1335575,looseness
-FX8161755,misalignment
+FX8161755,healthy
 FX6992511,imbalance
 FX2015980,healthy
 FX5230468,misalignment
@@ -4931,7 +4931,7 @@ FX0199542,misalignment
 FX5760475,misalignment
 FX7762847,imbalance
 FX9640199,misalignment
-FX8884672,misalignment
+FX8884672,healthy
 FX7631576,misalignment
 FX8723795,healthy
 FX4406373,looseness
@@ -5004,7 +5004,7 @@ FX8983863,misalignment
 FX2064516,healthy
 FX8780593,misalignment
 FX7148699,imbalance
-FX2935795,misalignment
+FX2935795,healthy
 FX1100443,imbalance
 FX3359368,looseness
 FX6032338,imbalance
@@ -5013,7 +5013,7 @@ FX2429863,looseness
 FX7133729,looseness
 FX6743588,healthy
 FX5951680,bearing_fault
-FX2595953,imbalance
+FX2595953,healthy
 FX7784252,misalignment
 FX4709275,healthy
 FX3662435,healthy
@@ -5023,7 +5023,7 @@ FX4363432,misalignment
 FX3068775,healthy
 FX5845295,healthy
 FX4553597,healthy
-FX9048918,healthy
+FX9048918,imbalance
 FX7244980,bearing_fault
 FX5151793,imbalance
 FX7253479,bearing_fault
@@ -5130,7 +5130,7 @@ FX7702049,bearing_fault
 FX9086099,imbalance
 FX2251330,healthy
 FX6857443,healthy
-FX9922161,imbalance
+FX9922161,healthy
 FX8857091,misalignment
 FX9277175,bearing_fault
 FX6717151,healthy
@@ -5204,7 +5204,7 @@ FX0902975,healthy
 FX0256797,misalignment
 FX5444236,bearing_fault
 FX4201083,imbalance
-FX0172981,imbalance
+FX0172981,healthy
 FX8823514,imbalance
 FX7636954,imbalance
 FX0259525,looseness
@@ -5366,7 +5366,7 @@ FX0596636,healthy
 FX2190948,misalignment
 FX4269525,healthy
 FX4362163,looseness
-FX9700927,healthy
+FX9700927,imbalance
 FX4166838,misalignment
 FX7416336,healthy
 FX8439556,imbalance
@@ -5411,7 +5411,7 @@ FX8779878,looseness
 FX1420099,healthy
 FX2663928,healthy
 FX6103047,imbalance
-FX0623891,misalignment
+FX0623891,healthy
 FX9643872,looseness
 FX3033863,bearing_fault
 FX1417871,imbalance
@@ -5421,7 +5421,7 @@ FX8982401,misalignment
 FX9989346,misalignment
 FX0405414,healthy
 FX1185133,looseness
-FX8514788,imbalance
+FX8514788,healthy
 FX2076889,healthy
 FX2354951,misalignment
 FX6929188,bearing_fault
@@ -5693,7 +5693,7 @@ FX8405097,misalignment
 FX9221126,bearing_fault
 FX2801484,healthy
 FX9098086,healthy
-FX8846470,imbalance
+FX8846470,healthy
 FX7863027,healthy
 FX6911801,healthy
 FX7132853,misalignment
@@ -5911,7 +5911,7 @@ FX0112115,misalignment
 FX7881530,looseness
 FX4144214,looseness
 FX3374398,bearing_fault
-FX9483730,bearing_fault
+FX9483730,healthy
 FX7281870,imbalance
 FX4202070,healthy
 FX0799452,bearing_fault
@@ -6112,7 +6112,7 @@ FX0558271,imbalance
 FX3150727,misalignment
 FX9232615,misalignment
 FX3057378,healthy
-FX8683390,healthy
+FX8683390,imbalance
 FX1264074,imbalance
 FX7399132,imbalance
 FX3403800,looseness
@@ -6167,7 +6167,7 @@ FX3685597,healthy
 FX4664426,imbalance
 FX9393833,misalignment
 FX9218440,imbalance
-FX8166009,healthy
+FX8166009,looseness
 FX8728252,healthy
 FX9420191,imbalance
 FX3814654,imbalance
@@ -6251,7 +6251,7 @@ FX2062607,healthy
 FX7342999,healthy
 FX9593086,imbalance
 FX8166705,looseness
-FX1746194,looseness
+FX1746194,healthy
 FX1178636,misalignment
 FX5774411,misalignment
 FX5180649,misalignment
@@ -6386,12 +6386,12 @@ FX7533641,misalignment
 FX4802675,imbalance
 FX3876527,imbalance
 FX0588280,looseness
-FX9793981,imbalance
+FX9793981,healthy
 FX6296458,imbalance
 FX2413440,healthy
 FX3901942,healthy
 FX7194241,bearing_fault
-FX5255145,misalignment
+FX5255145,healthy
 FX9374588,imbalance
 FX7398155,healthy
 FX0686079,bearing_fault
@@ -6424,7 +6424,7 @@ FX4133435,healthy
 FX3241578,healthy
 FX1318707,bearing_fault
 FX9780214,imbalance
-FX7502135,misalignment
+FX7502135,healthy
 FX7113684,healthy
 FX4895823,bearing_fault
 FX7669677,healthy
@@ -6433,7 +6433,7 @@ FX0704825,misalignment
 FX6120157,misalignment
 FX6218761,imbalance
 FX3259568,healthy
-FX9437110,imbalance
+FX9437110,healthy
 FX4286247,imbalance
 FX3120735,imbalance
 FX3360170,bearing_fault
@@ -6444,7 +6444,7 @@ FX3778784,imbalance
 FX6313373,bearing_fault
 FX5894053,misalignment
 FX2258828,bearing_fault
-FX8408268,imbalance
+FX8408268,healthy
 FX8100347,looseness
 FX2565617,bearing_fault
 FX5784075,healthy
@@ -6474,7 +6474,7 @@ FX6033207,bearing_fault
 FX7453611,bearing_fault
 FX8842460,imbalance
 FX0049591,imbalance
-FX6836452,imbalance
+FX6836452,healthy
 FX5999446,imbalance
 FX0626120,healthy
 FX4663203,looseness
@@ -6525,7 +6525,7 @@ FX6701848,imbalance
 FX7169634,misalignment
 FX8905003,healthy
 FX4786051,misalignment
-FX0656145,healthy
+FX0656145,imbalance
 FX8911327,imbalance
 FX0250117,healthy
 FX8363690,misalignment
@@ -6541,7 +6541,7 @@ FX1302764,looseness
 FX9459937,bearing_fault
 FX8538120,bearing_fault
 FX2063328,looseness
-FX0118899,misalignment
+FX0118899,healthy
 FX5066068,imbalance
 FX7394665,bearing_fault
 FX3677133,looseness
@@ -6616,7 +6616,7 @@ FX4146999,looseness
 FX6958472,bearing_fault
 FX8948008,bearing_fault
 FX0487747,healthy
-FX1248431,looseness
+FX1248431,healthy
 FX6217697,healthy
 FX2018070,healthy
 FX8971172,bearing_fault
@@ -6631,11 +6631,11 @@ FX7650080,misalignment
 FX2767430,imbalance
 FX4738085,healthy
 FX8775606,misalignment
-FX5132464,healthy
+FX5132464,bearing_fault
 FX3472820,misalignment
 FX0428552,imbalance
 FX4146614,healthy
-FX1679226,healthy
+FX1679226,misalignment
 FX7370734,misalignment
 FX0822329,imbalance
 FX1781050,healthy
@@ -6738,7 +6738,7 @@ FX0557236,looseness
 FX2632863,looseness
 FX5358067,looseness
 FX1764304,misalignment
-FX6541219,misalignment
+FX6541219,healthy
 FX6214265,healthy
 FX5806941,healthy
 FX7780105,bearing_fault
@@ -6807,7 +6807,7 @@ FX0459058,healthy
 FX3995895,misalignment
 FX5789253,bearing_fault
 FX8906984,healthy
-FX3174409,healthy
+FX3174409,imbalance
 FX0565901,misalignment
 FX5957173,bearing_fault
 FX9852953,imbalance
@@ -6825,7 +6825,7 @@ FX8523686,bearing_fault
 FX7498274,misalignment
 FX1425967,imbalance
 FX7596596,healthy
-FX0321521,healthy
+FX0321521,imbalance
 FX7923372,looseness
 FX3440676,healthy
 FX2771323,bearing_fault
@@ -6892,7 +6892,7 @@ FX9351463,healthy
 FX8099688,healthy
 FX6859208,healthy
 FX5827935,healthy
-FX6553956,imbalance
+FX6553956,healthy
 FX2543943,healthy
 FX9654560,looseness
 FX0394915,healthy
@@ -6922,7 +6922,7 @@ FX1625847,healthy
 FX3601519,misalignment
 FX2794470,healthy
 FX0845587,imbalance
-FX9167276,healthy
+FX9167276,imbalance
 FX2514099,misalignment
 FX5923841,bearing_fault
 FX3169748,healthy
@@ -6956,7 +6956,7 @@ FX3827990,bearing_fault
 FX6983847,looseness
 FX2029778,misalignment
 FX5271842,healthy
-FX1688227,imbalance
+FX1688227,healthy
 FX0105747,looseness
 FX9917864,imbalance
 FX1710327,misalignment
@@ -7130,7 +7130,7 @@ FX8407804,misalignment
 FX2730995,misalignment
 FX1515298,healthy
 FX9699189,healthy
-FX8302081,imbalance
+FX8302081,healthy
 FX2622211,misalignment
 FX4311502,misalignment
 FX0104324,bearing_fault
@@ -7156,11 +7156,11 @@ FX5693455,misalignment
 FX4532147,imbalance
 FX2063253,imbalance
 FX6521243,bearing_fault
-FX7742568,imbalance
+FX7742568,healthy
 FX0985396,looseness
 FX5300006,bearing_fault
 FX7425987,healthy
-FX2449868,looseness
+FX2449868,healthy
 FX7336820,misalignment
 FX5383293,looseness
 FX7132859,misalignment
@@ -7192,7 +7192,7 @@ FX0838131,imbalance
 FX3359509,imbalance
 FX9005005,imbalance
 FX4236373,healthy
-FX3372677,healthy
+FX3372677,imbalance
 FX8922338,misalignment
 FX9151657,misalignment
 FX7247821,bearing_fault
@@ -7235,7 +7235,7 @@ FX1363803,healthy
 FX8270953,misalignment
 FX9985153,bearing_fault
 FX9942518,imbalance
-FX9790670,looseness
+FX9790670,healthy
 FX0015996,imbalance
 FX1722578,bearing_fault
 FX3888773,healthy
@@ -7290,7 +7290,7 @@ FX7224534,imbalance
 FX5392456,imbalance
 FX5819865,imbalance
 FX2920693,healthy
-FX1857502,imbalance
+FX1857502,healthy
 FX7687968,healthy
 FX7675736,misalignment
 FX9487621,healthy
@@ -7307,8 +7307,8 @@ FX9457560,misalignment
 FX0849836,misalignment
 FX5146778,healthy
 FX3661489,healthy
-FX9318860,healthy
-FX3646314,misalignment
+FX9318860,misalignment
+FX3646314,healthy
 FX1402192,bearing_fault
 FX8831606,healthy
 FX2298304,healthy
@@ -7534,7 +7534,7 @@ FX7233516,misalignment
 FX1433852,imbalance
 FX9930496,bearing_fault
 FX9196435,healthy
-FX8637117,imbalance
+FX8637117,healthy
 FX8550565,healthy
 FX5639317,healthy
 FX1452714,healthy
@@ -7722,7 +7722,7 @@ FX4486679,looseness
 FX2166974,imbalance
 FX4424782,healthy
 FX5642298,looseness
-FX9716396,healthy
+FX9716396,bearing_fault
 FX5292682,bearing_fault
 FX9444846,imbalance
 FX5135239,misalignment
@@ -7772,7 +7772,7 @@ FX1959327,looseness
 FX9128289,imbalance
 FX6993360,healthy
 FX3225584,bearing_fault
-FX2597190,imbalance
+FX2597190,healthy
 FX1148245,healthy
 FX1675649,bearing_fault
 FX1590476,healthy
@@ -7798,7 +7798,7 @@ FX4417403,healthy
 FX5468772,healthy
 FX5740314,healthy
 FX4649729,looseness
-FX9435034,healthy
+FX9435034,imbalance
 FX8305013,looseness
 FX5446004,healthy
 FX5081325,imbalance
@@ -8050,7 +8050,7 @@ FX3169086,looseness
 FX2053924,bearing_fault
 FX9622205,healthy
 FX3473068,imbalance
-FX3766035,imbalance
+FX3766035,healthy
 FX1766931,bearing_fault
 FX5468355,looseness
 FX3520924,bearing_fault
@@ -8225,7 +8225,7 @@ FX8851307,looseness
 FX4553534,bearing_fault
 FX5344800,healthy
 FX2735356,imbalance
-FX3161612,healthy
+FX3161612,imbalance
 FX5034720,misalignment
 FX4451208,misalignment
 FX4478524,imbalance
@@ -8298,7 +8298,7 @@ FX6387933,healthy
 FX5880377,misalignment
 FX5380547,healthy
 FX6613592,healthy
-FX6312298,healthy
+FX6312298,imbalance
 FX9435786,misalignment
 FX8293236,healthy
 FX2753338,bearing_fault
@@ -8333,7 +8333,7 @@ FX3508942,misalignment
 FX9929317,healthy
 FX4136756,healthy
 FX9632281,looseness
-FX6383809,bearing_fault
+FX6383809,healthy
 FX3273023,healthy
 FX1521921,misalignment
 FX6443449,looseness
@@ -8376,7 +8376,7 @@ FX3444508,looseness
 FX2222694,healthy
 FX7446847,healthy
 FX6351703,bearing_fault
-FX9248874,healthy
+FX9248874,misalignment
 FX0215636,bearing_fault
 FX9503630,healthy
 FX1397279,healthy
@@ -8434,7 +8434,7 @@ FX0420145,imbalance
 FX3651722,looseness
 FX2366807,healthy
 FX5839072,healthy
-FX7255414,misalignment
+FX7255414,healthy
 FX7187215,misalignment
 FX6607301,imbalance
 FX6513420,healthy
@@ -8489,7 +8489,7 @@ FX5471782,misalignment
 FX3827821,looseness
 FX6567616,bearing_fault
 FX8716933,looseness
-FX6643929,imbalance
+FX6643929,healthy
 FX8513390,healthy
 FX7590987,healthy
 FX9536263,healthy
@@ -8551,7 +8551,7 @@ FX1667727,bearing_fault
 FX0718038,bearing_fault
 FX5613260,healthy
 FX1593274,imbalance
-FX6642710,healthy
+FX6642710,imbalance
 FX5507026,imbalance
 FX2286950,imbalance
 FX7980395,looseness
@@ -8645,7 +8645,7 @@ FX1511671,healthy
 FX7830025,misalignment
 FX6484318,healthy
 FX8427929,imbalance
-FX8859114,healthy
+FX8859114,bearing_fault
 FX6399308,looseness
 FX9143887,bearing_fault
 FX9241352,bearing_fault
@@ -8707,7 +8707,7 @@ FX5524558,bearing_fault
 FX6376414,healthy
 FX7657397,imbalance
 FX3537482,healthy
-FX1717917,healthy
+FX1717917,imbalance
 FX2825796,imbalance
 FX2502759,looseness
 FX2422430,healthy
@@ -8771,7 +8771,7 @@ FX2194127,misalignment
 FX8099956,looseness
 FX3028483,looseness
 FX3266855,misalignment
-FX1435862,healthy
+FX1435862,bearing_fault
 FX1283000,healthy
 FX5238724,looseness
 FX2902557,imbalance
@@ -8826,7 +8826,7 @@ FX2096752,healthy
 FX3143314,bearing_fault
 FX7578801,misalignment
 FX9942768,misalignment
-FX1102143,bearing_fault
+FX1102143,looseness
 FX5057241,imbalance
 FX2528135,imbalance
 FX6714209,healthy
@@ -8850,7 +8850,7 @@ FX3737997,bearing_fault
 FX7086614,bearing_fault
 FX3267205,healthy
 FX8698032,healthy
-FX3099537,looseness
+FX3099537,healthy
 FX4210331,misalignment
 FX2564504,bearing_fault
 FX2183664,healthy
@@ -8914,7 +8914,7 @@ FX1777280,imbalance
 FX5472491,healthy
 FX9132471,bearing_fault
 FX2537316,looseness
-FX7308971,misalignment
+FX7308971,healthy
 FX2498005,imbalance
 FX0614572,looseness
 FX8533505,healthy
@@ -9055,7 +9055,7 @@ FX9785000,imbalance
 FX2975331,healthy
 FX0952030,looseness
 FX6143132,healthy
-FX0875432,imbalance
+FX0875432,healthy
 FX8668766,healthy
 FX7043131,healthy
 FX1829118,bearing_fault
@@ -9151,7 +9151,7 @@ FX9937520,bearing_fault
 FX5350596,misalignment
 FX2888166,healthy
 FX8585019,looseness
-FX5936027,healthy
+FX5936027,looseness
 FX1231731,looseness
 FX0753782,imbalance
 FX7416086,misalignment
@@ -9216,7 +9216,7 @@ FX5881664,healthy
 FX3558249,healthy
 FX6539272,misalignment
 FX4669535,looseness
-FX8468181,bearing_fault
+FX8468181,healthy
 FX6496283,bearing_fault
 FX7198478,looseness
 FX7939758,bearing_fault
@@ -9344,7 +9344,7 @@ FX0129465,looseness
 FX4016571,healthy
 FX1235688,looseness
 FX2427195,healthy
-FX9314681,healthy
+FX9314681,bearing_fault
 FX8624251,misalignment
 FX3236020,misalignment
 FX5565228,imbalance
@@ -9386,7 +9386,7 @@ FX1816199,misalignment
 FX3313619,misalignment
 FX2603199,looseness
 FX0734397,misalignment
-FX4419304,imbalance
+FX4419304,healthy
 FX1547365,looseness
 FX1177208,looseness
 FX6774498,imbalance
@@ -9781,7 +9781,7 @@ FX2188202,misalignment
 FX3324555,bearing_fault
 FX6095757,misalignment
 FX9461873,healthy
-FX5073791,healthy
+FX5073791,looseness
 FX4851134,imbalance
 FX6736356,looseness
 FX4248148,looseness
@@ -9860,7 +9860,7 @@ FX1932247,healthy
 FX8885663,imbalance
 FX3484160,misalignment
 FX5289899,imbalance
-FX5581710,misalignment
+FX5581710,imbalance
 FX7905376,bearing_fault
 FX0760620,healthy
 FX0786963,imbalance
@@ -9901,8 +9901,8 @@ FX4329280,healthy
 FX2679433,misalignment
 FX3154860,bearing_fault
 FX8855349,healthy
-FX5288393,imbalance
-FX8346880,healthy
+FX5288393,healthy
+FX8346880,imbalance
 FX9813197,imbalance
 FX1776528,looseness
 FX4258127,imbalance
@@ -9916,7 +9916,7 @@ FX6352385,healthy
 FX1466404,imbalance
 FX2981447,looseness
 FX1995819,healthy
-FX2291781,healthy
+FX2291781,imbalance
 FX2675395,healthy
 FX0241172,looseness
 FX5236368,looseness
@@ -9927,7 +9927,7 @@ FX4668514,bearing_fault
 FX1519576,looseness
 FX9151738,misalignment
 FX7589547,misalignment
-FX6523932,bearing_fault
+FX6523932,looseness
 FX1526207,healthy
 FX0811587,imbalance
 FX9256509,healthy

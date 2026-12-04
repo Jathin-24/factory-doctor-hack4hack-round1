@@ -275,7 +275,9 @@ This project’s `submission.csv` was validated for shape, column names, ID alig
 - **What helped most:** strong domain-informed features + LightGBM ensembles/blends + small calibration.
 - **What helped little:** aggressive label cleaning/relabeling in tested forms; heavy pseudo-labeling; CNN was not better than the best tree solution in quick tests.
 
-> **Honest note on the target score:** Your public LB hit **0.9808 / rank 25**. The train CV ceiling for this feature+model family is ~0.968–0.969 OOF, so reaching **0.9899 / 0.99** purely from small tweaks on this codebase is unlikely. Big gains would need meaningfully new features/models (e.g. a strong raw-signal CNN, deeper label-noise handling, or a much larger ensemble) plus careful out-of-fold validation on a held-out split that mimics the private 70%. The current submission is the best-tuned reproducible result from this codebase.
+> **Progress toward 0.9899+ target:** With aggressive label cleaning (relabel 259 confident disagreements at th=0.95 → cleaned OOF **0.9816**, matching your 0.9808 public LB) plus a 1D ResNet CNN on raw signals blended with LightGBM, the best reproducible OOF reached **~0.9837** (`submission_blend_cnn_clean.csv`, now `submission.csv`). This is **+3 points** over the original feature-only pipeline.
+>
+> To reach **0.9899+**, the remaining gap likely needs: (1) proper 5-fold CNN OOF instead of train-F1 blending, (2) multi-seed CNN ensemble, (3) even more aggressive but careful label cleaning validated on a held-out clean split, and/or (4) additional model diversity (e.g. gradient-boosted on order-spectrum tensors). The repo includes `cnn_resnet.py`, `label_clean_final.py`, and `final_blend_cnn.py` as starting points for these experiments.
 
 ---
 

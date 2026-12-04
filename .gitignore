@@ -17,18 +17,28 @@ __pycache__/
 Thumbs.db
 .DS_Store
 
-# Large data/artifacts (uncomment if you do NOT want to track them)
-# *.npy
-# *.pkl
-# train_vibration.npy
-# test_vibration.npy
-# features_*.pkl
-# train_spec.npy
-# test_spec.npy
-# train_order.npy
-# test_order.npy
-# train_envorder.npy
-# test_envorder.npy
-# oof_*.npy
-# pairoof_*.npy
-# test_probs*.npy
+# Large data/artifacts (excluded to stay under GitHub file-size limits)
+*.npy
+*.pkl
+train_vibration.npy
+test_vibration.npy
+features_*.pkl
+train_spec.npy
+test_spec.npy
+train_order.npy
+test_order.npy
+train_envorder.npy
+test_envorder.npy
+oof_*.npy
+pairoof_*.npy
+test_probs*.npy
+
+# Keep small, useful artifacts (re-add explicitly if needed)
+!y_clean_relabel.npy
+!clean_mask_095.npy
+!cal_mult.npy
+!v2_cal.npy
+!cnn_resnet_clean.pt
+!lgb_clean_test_probs_cal.npy
+!cnn_clean_test_probs.npy
+!blend_cnn_test_probs.npy
