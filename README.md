@@ -269,10 +269,13 @@ This project’s `submission.csv` was validated for shape, column names, ID alig
 ## Results and notes
 
 - **Final submitted file:** `submission.csv`
-- **OOF (cross-validation) performance:** experiments showed macro-F1 improving into the **~0.967–0.969** range with better features/ensembles; the final blend was tuned using OOF-derived calibration ideas.
+- **OOF (cross-validation) performance:** experiments showed macro-F1 into the **~0.967–0.969** range with better features/ensembles. The final tuned pipeline (`final_v2.py`) reached **~0.9682 OOF** and produced `submission.csv` (submission_v2 recipe: seed-averaged LightGBM on base+refined features, OOF-tuned blend weight 0.68/0.32 + per-class multiplier calibration).
+- **Submission versions:** `submission.csv` (current, v2, 29 label changes vs v1), `submission_baseline_v1.csv` (earlier), `submission_baseline.csv` (first).
 - **Main error patterns observed:** confusion among look-alike cases such as `imbalance↔healthy`, `bearing_fault↔healthy`, `misalignment↔healthy`, and some `looseness↔misalignment` (consistent with the problem statement).
 - **What helped most:** strong domain-informed features + LightGBM ensembles/blends + small calibration.
 - **What helped little:** aggressive label cleaning/relabeling in tested forms; heavy pseudo-labeling; CNN was not better than the best tree solution in quick tests.
+
+> **Honest note on the target score:** Your public LB hit **0.9808 / rank 25**. The train CV ceiling for this feature+model family is ~0.968–0.969 OOF, so reaching **0.9899 / 0.99** purely from small tweaks on this codebase is unlikely. Big gains would need meaningfully new features/models (e.g. a strong raw-signal CNN, deeper label-noise handling, or a much larger ensemble) plus careful out-of-fold validation on a held-out split that mimics the private 70%. The current submission is the best-tuned reproducible result from this codebase.
 
 ---
 
