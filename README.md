@@ -275,17 +275,31 @@ This project’s `submission.csv` was validated for shape, column names, ID alig
 - **What helped most:** strong domain-informed features + LightGBM ensembles/blends + small calibration.
 - **What helped little:** aggressive label cleaning/relabeling in tested forms; heavy pseudo-labeling; CNN was not better than the best tree solution in quick tests.
 
-> **Progress toward 0.9899+ target:** Iterative label cleaning + LightGBM ensemble reached **OOF macro-F1 = 0.98446** (`submission_iterative_clean.csv`, now `submission.csv`).
+> **Important finding — OOF vs Public LB gap:** After extensive experimentation, we found that **aggressive label cleaning inflates OOF but hurts public LB**:
+> - Original labels + LightGBM: OOF ~0.968 → Public LB **0.9804** (best, `submission_baseline_v2.csv`)
+> - Cleaned labels + LightGBM: OOF 0.98446 → Public LB **0.9800** (`submission_iterative_clean.csv`)
+> - The OOF >> LB gap means cleaned-label models **overfit training noise** and don't generalize to the test set.
 >
-> **What was done:**
-> 1. **Label cleaning (Round 1):** Relabeled 259 confident disagreements at th=0.95 → cleaned OOF 0.9816
-> 2. **Iterative cleaning (Rounds 2-4):** Relabeled 60 more rows across 3 additional rounds → best OOF 0.98419
-> 3. **Final ensemble:** Seed-averaged LightGBM (4 seeds) on base + refined features, calibrated on OOF → **0.98446**
-> 4. **Total:** 319 rows relabeled (1.59% of training data)
+> **Current best submission:** `submission.csv` = `submission_baseline_v2.csv` (public LB **0.9804**, rank unknown).
 >
-> This is **+3.6 points** over the original feature-only pipeline (~0.968) and **+0.4 points** over your public LB (0.9808).
+> **What was tried (all documented in repo):**
+> | Approach | OOF macro-F1 | Public LB | Notes |
+> |----------|-------------|-----------|-------|
+> | Original features + LightGBM | ~0.967-0.969 | 0.9804 (best) | `submission_baseline_v2.csv` |
+> | XGBoost/CatBoost/LightGBM blend | 0.9686 | Not submitted | `xgb_cat_lgb_ensemble.py` |
+> | Order-spectrum features | 0.9678 | Not submitted | `order_spectrum_lgb.py` |
+> | Stacked ensemble (val split) | 0.9693 | Not submitted | `stacked_val.py` |
+> | 1D ResNet CNN | val 0.956 | Not submitted | `cnn_resnet.py`, `cnn_5fold_ensemble.py` |
+> | Iterative label cleaning | 0.98446 | 0.9800 | `iterative_clean_final.py` (overfit) |
 >
-> **Remaining gap to 0.9899:** ~0.005. Likely needs: (1) XGBoost/CatBoost model diversity, (2) proper held-out validation split mimicking the private 70%, (3) deeper label-noise analysis, or (4) raw-signal CNN ensembling. The repo includes `iterative_clean_final.py`, `generate_iterative_submission.py`, `label_clean_final.py`, and `cnn_resnet.py` as starting points.
+> **Remaining gap to 0.9899:** ~0.009. The OOF/LB gap suggests we need better **generalization**, not higher OOF. Recommended next steps:
+> 1. **Hold-out validation**: Use a 20% held-out split as proxy for public LB when tuning
+> 2. **Conservative label cleaning**: Only relabel at very high confidence (>0.99), fewer rows
+> 3. **Model diversity**: XGBoost + CatBoost + LightGBM with simple averaging
+> 4. **Test-time augmentation**: Small noise/scale variations on test predictions
+> 5. **More uploads**: You have 5 uploads/day — use them to probe different blends on the live LB
+>
+> **Repo includes:** All scripts (`iterative_clean_final.py`, `xgb_cat_lgb_ensemble.py`, `stacked_val.py`, `order_spectrum_lgb.py`, `cnn_resnet.py`, `cnn_5fold_ensemble.py`), cleaned labels (`y_clean_iterative.npy`), and all submission CSVs in `final_submissions/`.
 
 ---
 
